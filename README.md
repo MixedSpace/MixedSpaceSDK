@@ -5,21 +5,23 @@ MixedSpace SDK 为 Unity 应用提供视觉定位、地图管理和空间对齐�
 - Unity 版本要求为 2022.3 或更高，具体平台还需满足对应厂商 SDK 的要求。
 - 通用包的标识为 `com.ningfeng.mixedspace`。鸿蒙项目请使用 [MixedSpace Harmony SDK](https://github.com/MixedSpace/MixedSpaceSDK_Harmony)。
 
-## 安装 2.0.3
+Windows 编辑器支持授权验证、地图管理和点云预览。相机取帧和视觉定位请在目标设备上验证。
 
-请先备份项目和已修改的示例。若项目中已安装其他版本的 MixedSpace SDK，请先移除旧包，避免程序集名或资源 GUID 冲突。通用包与鸿蒙包请选择其一。
+## 安装 2.0.4
+
+请先备份项目和已修改的示例。已通过 OpenUPM 安装同名包的项目可在 Package Manager 中直接更新。切换包名或安装方式时，请先移除原有依赖，避免程序集名或资源 GUID 冲突。通用包与鸿蒙包请选择其一。
 
 ### Git URL
 
 打开 **Window → Package Manager**，单击 **＋ → Add package from git URL…**，粘贴下方地址并单击 **Add**。
 
 ```text
-https://github.com/MixedSpace/MixedSpaceSDK.git#v2.0.3
+https://github.com/MixedSpace/MixedSpaceSDK.git#v2.0.4
 ```
 
 ### OpenUPM
 
-OpenUPM 收录并构建该版本后，也可以通过注册表安装。打开 **Edit → Project Settings → Package Manager → Scoped Registries**，新增以下配置并保存。
+打开 **Edit → Project Settings → Package Manager → Scoped Registries**，新增以下配置并保存。
 
 | 字段 | 值 |
 | --- | --- |
@@ -27,7 +29,7 @@ OpenUPM 收录并构建该版本后，也可以通过注册表安装。打开 **
 | URL | `https://package.openupm.com` |
 | Scopes | `com.ningfeng.mixedspace` |
 
-回到 **Package Manager**，单击 **＋ → Add package by name…**，输入包名 `com.ningfeng.mixedspace` 和版本号 `2.0.3`，单击 **Add**。
+回到 **Package Manager**，单击 **＋ → Add package by name…**，输入包名 `com.ningfeng.mixedspace` 和版本号 `2.0.4`，单击 **Add**。
 
 ### 本地安装
 
