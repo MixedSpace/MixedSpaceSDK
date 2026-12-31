@@ -391,6 +391,9 @@ namespace MixedSpace
         [DllImport(Library, EntryPoint = FrameApi + "GetRenderEventFunc", CallingConvention = CallingConvention.Cdecl)]
         internal static extern IntPtr GetFrameCallback();
 
+        [DllImport(Library, EntryPoint = FrameApi + "GetVulkanRenderEvent", CallingConvention = CallingConvention.Cdecl)]
+        internal static extern IntPtr GetVulkanFrameCallback(out int eventId);
+
         [DllImport(Library, EntryPoint = FrameApi + "HookGetInstanceProcAddr", CallingConvention = CallingConvention.Cdecl)]
         internal static extern IntPtr BindInstanceProc(IntPtr original);
 #endif

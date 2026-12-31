@@ -7,7 +7,7 @@ MixedSpace SDK 为 Unity 应用提供视觉定位、地图管理和空间对齐�
 
 Windows 编辑器支持授权验证、地图管理和点云预览。相机取帧和视觉定位请在目标设备上验证。
 
-## 安装 2.0.4
+## 安装 2.0.5
 
 请先备份项目和已修改的示例。已通过 OpenUPM 安装同名包的项目可在 Package Manager 中直接更新。切换包名或安装方式时，请先移除原有依赖，避免程序集名或资源 GUID 冲突。通用包与鸿蒙包请选择其一。
 
@@ -16,7 +16,7 @@ Windows 编辑器支持授权验证、地图管理和点云预览。相机取帧
 打开 **Window → Package Manager**，单击 **＋ → Add package from git URL…**，粘贴下方地址并单击 **Add**。
 
 ```text
-https://github.com/MixedSpace/MixedSpaceSDK.git#v2.0.4
+https://github.com/MixedSpace/MixedSpaceSDK.git#v2.0.5
 ```
 
 ### OpenUPM
@@ -29,7 +29,7 @@ https://github.com/MixedSpace/MixedSpaceSDK.git#v2.0.4
 | URL | `https://package.openupm.com` |
 | Scopes | `com.ningfeng.mixedspace` |
 
-回到 **Package Manager**，单击 **＋ → Add package by name…**，输入包名 `com.ningfeng.mixedspace` 和版本号 `2.0.4`，单击 **Add**。
+回到 **Package Manager**，单击 **＋ → Add package by name…**，输入包名 `com.ningfeng.mixedspace` 和版本号 `2.0.5`，单击 **Add**。
 
 ### 本地安装
 
